@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | White Opal</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        @media(max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-info {
+            padding-right: 40px;
+        }
+
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+        }
+
+        .contact-info p {
+            color: var(--color-gray);
+            margin-bottom: 32px;
+        }
+
+        .contact-detail {
+            margin-bottom: 24px;
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-bottom: 8px;
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+        }
+
+        .contact-detail a {
+            color: var(--color-gray);
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px 0;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--color-light-gray);
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            color: var(--color-black);
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-bottom-color: var(--color-black);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="light-text">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/white-opal-logo.png" alt="White Opal Logo">
+            </a>
+        </div>
+        <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="collection.html">Collection</a>
+            <a href="craftsmanship.html">Craftsmanship</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="shop.html" class="nav-cta">Shop Now</a>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <img src="images/white-opal-contact-hero.jpg" alt="Boutique Experience" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <h1 class="page-title fade-in">Get In Touch</h1>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-padding" style="padding-top: 60px;">
+        <div class="contact-container">
+            <!-- Info -->
+            <div class="contact-info fade-in">
+                <h2>Visit Our Boutique</h2>
+                <p>We invite you to experience White Opal in its most intimate form. <br>
+                    Visit our flagship fragrance house or connect with our private concierge for a personalized scent
+                    consultation.</p>
+
+                <div class="contact-detail">
+                    <strong>Address</strong>
+                    <p style="margin-bottom: 0;">Maison White Opal<br>Rue de la Paix<br>75002 Paris<br>France</p>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Concierge</strong>
+                    <a href="mailto:concierge@whiteopal.com">concierge@whiteopal.com</a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form-wrap fade-in delay-200">
+                <form action="#" method="POST"
+                    onsubmit="event.preventDefault(); alert('Thank you for contacting White Opal. Our concierge will be in touch shortly.');">
+                    <div class="form-group">
+                        <input type="text" class="form-control" name="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">Send
+                        Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="white-opal-footer"></div>
+
+    <script src="js/components.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

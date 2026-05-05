@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | White Opal</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="light-text">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/white-opal-logo.png" alt="White Opal Logo">
+            </a>
+        </div>
+        <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="collection.html">Collection</a>
+            <a href="craftsmanship.html">Craftsmanship</a>
+            <a href="contact.html">Contact</a>
+            <a href="shop.html" class="nav-cta">Shop Now</a>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero-heritage">
+        <div class="hero-content">
+            <h1 class="page-title fade-in">Our Heritage</h1>
+            <p class="hero-subtitle fade-in delay-100">Crafted with Tradition. Refined by Time.</p>
+        </div>
+    </section>
+
+    <!-- Story Content -->
+    <div class="about-page-content">
+        <section class="about-section section-padding" style="padding-top: 40px;">
+            <div class="container">
+                <div class="about-text fade-in">
+                    <h2 class="story-title">The Inception</h2>
+                    <p>Founded with a vision to revive the artistry of fine French
+                        perfumery, White Opal was born from a desire to embrace the distinct minimalism of modern
+                        design. We believe that a fragrance is an invisible garment, a signature of one's presence.</p>
+                    <p>Our founder sought to create perfumes that strip away the excess, focusing solely on the purity
+                        of the finest raw extracts from around the world.</p>
+                </div>
+                <div class="story-img-wrap fade-in delay-200">
+                    <img src="images/white-opal-inception.jpg" alt="White Opal Perfume Crafting"
+                        class="inception-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section vision-section section-padding">
+            <div class="container">
+                <div class="story-img-wrap fade-in">
+                    <img src="images/white-opal-vision-mission.jpg" alt="White Opal Vision & Mission"
+                        class="about-image">
+                </div>
+                <div class="about-text fade-in delay-200">
+                    <h2 class="story-title">Vision & Mission</h2>
+                    <p>Our mission is to craft olfactive masterpieces that empower the wearer. We source ethically
+                        harvested ingredients, partnering with multi-generational farmers to ensure unparalleled
+                        quality.</p>
+                    <p>We create timeless elegance in every drop—fragrances meant to be cherished, remembered, and
+                        passed down.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <div id="white-opal-footer"></div>
+
+    <script src="js/components.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const image = document.querySelector(".inception-image");
+            if (image) {
+                const observer = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            image.classList.add("show");
+                        }
+                    });
+                }, { threshold: 0.3 });
+
+                observer.observe(image);
+            }
+        });
+    </script>
+</body>
+
+</html>
